@@ -1,0 +1,17 @@
+{
+  "train": {
+    "records": 852,
+    "records_with_ttp": 326,
+    "records_with_iocs": 796
+  },
+  "validation": {
+    "records": 155,
+    "records_with_ttp": 70,
+    "records_with_iocs": 152
+  },
+  "test": {
+    "records": 110,
+    "records_with_ttp": 48,
+    "records_with_iocs": 101
+  }
+}

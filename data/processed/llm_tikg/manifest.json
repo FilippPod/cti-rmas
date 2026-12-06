@@ -1,0 +1,41 @@
+{
+  "dataset": "LLM-TIKG-dataset",
+  "source_dir": "data/external/LLM-TIKG-dataset",
+  "seed": 42,
+  "split_ratios": {
+    "train": 0.8,
+    "validation": 0.1,
+    "test": 0.09999999999999995
+  },
+  "input_target_contract": {
+    "x": "instruction plus optional input; used as the CTI source text",
+    "y": "output; used as the ground-truth target text for Emb(y) in the inner-loop cosine loss"
+  },
+  "files": [
+    {
+      "file": "entity&relationship.json",
+      "suffix": ".json",
+      "records_read": 1762,
+      "records_with_instruction_input_output_schema": 1762
+    }
+  ],
+  "validation": {
+    "records_read": 1762,
+    "schema_matching_records": 1762,
+    "valid_before_deduplication": 1762,
+    "duplicates_removed": 124,
+    "rejected_records": 0,
+    "split_sizes": {
+      "train": 1310,
+      "validation": 164,
+      "test": 164
+    }
+  },
+  "output_schema": {
+    "id": "stable SHA-256-derived record identifier",
+    "x": "model input",
+    "y": "ground-truth output",
+    "source_file": "path relative to source directory",
+    "source_index": "row index in source file"
+  }
+}

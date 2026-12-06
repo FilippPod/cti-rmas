@@ -1,0 +1,16 @@
+{
+  "examples": 164,
+  "checkpoint": "models\\final32\\outer_links_cti_recursive_mas_best.pt",
+  "latent_steps": 8,
+  "recursion_rounds": 1,
+  "max_target_tokens": 32,
+  "mean_teacher_forced_ce_loss": 0.37459657250381095,
+  "exact_match": 0.0,
+  "entity_macro_precision": 0.25897212543554005,
+  "entity_macro_recall": 0.21687761763981275,
+  "entity_macro_f1": 0.21822045270376464,
+  "relation_macro_precision": 0.4298780487804878,
+  "relation_macro_recall": 0.42886178861788615,
+  "relation_macro_f1": 0.4292682926829269,
+  "predictions": "results\\final32\\r1_cti_recursive_mas_test_predictions_R1.jsonl"
+}

@@ -1,0 +1,24 @@
+{
+  "train": {
+    "reports": 49,
+    "prose_units": 998,
+    "structured_units": 982,
+    "ttp_labels": 835,
+    "ioc_candidates": 8382
+  },
+  "validation": {
+    "reports": 12,
+    "prose_units": 178,
+    "structured_units": 148,
+    "ttp_labels": 168,
+    "ioc_candidates": 1011
+  },
+  "test": {
+    "reports": 10,
+    "prose_units": 132,
+    "structured_units": 113,
+    "ttp_labels": 139,
+    "ioc_candidates": 1105
+  },
+  "test_gold_templates": 10
+}

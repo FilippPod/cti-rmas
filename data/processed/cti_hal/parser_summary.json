@@ -1,0 +1,9 @@
+{
+  "input_pdf_count": 71,
+  "successfully_parsed_reports": 71,
+  "failed_reports": 0,
+  "pages": 992,
+  "prose_chunks": 1308,
+  "tables": 1243,
+  "ioc_candidates": 10501
+}

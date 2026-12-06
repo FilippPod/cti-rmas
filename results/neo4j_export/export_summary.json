@@ -1,0 +1,7 @@
+{
+  "reports": 3,
+  "nodes": 304,
+  "relationships": 405,
+  "table_ioc_edges": 321,
+  "output_dir": "artifacts\\table_aware_poc\\neo4j_export"
+}

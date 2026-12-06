@@ -1,0 +1,15 @@
+{
+  "examples": 164,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "latent_steps": 8,
+  "max_target_tokens": 32,
+  "mean_teacher_forced_ce_loss": 7.776867378048781,
+  "exact_match": 0.0,
+  "entity_macro_precision": 0.16463414634146342,
+  "entity_macro_recall": 0.16463414634146342,
+  "entity_macro_f1": 0.16463414634146342,
+  "relation_macro_precision": 0.47560975609756095,
+  "relation_macro_recall": 0.47560975609756095,
+  "relation_macro_f1": 0.47560975609756095,
+  "predictions": "results\\final32\\single_agent_test_predictions.jsonl"
+}

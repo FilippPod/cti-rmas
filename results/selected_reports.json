@@ -1,0 +1,20 @@
+[
+  {
+    "report_id": "apt29__cosmicduke",
+    "actor": "apt29",
+    "tables_with_iocs": 19,
+    "pages": 16
+  },
+  {
+    "report_id": "fin7__fin7_not_finished_morphisec_spots_new_campaign",
+    "actor": "fin7",
+    "tables_with_iocs": 11,
+    "pages": 10
+  },
+  {
+    "report_id": "oilrig__apt34_the_helix_kitten_cybercriminal_group_loves_to_meow_middle_eastern_and_international_organizations",
+    "actor": "oilrig",
+    "tables_with_iocs": 10,
+    "pages": 24
+  }
+]
